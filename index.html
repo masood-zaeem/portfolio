@@ -171,29 +171,77 @@
     }
     .mobile-menu.open { display: flex; }
 
+    /* Profile Avatars */
+    .avatar {
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 18%;
+      border: 2px solid rgba(59, 130, 246, 0.45);
+      box-shadow: 0 0 24px rgba(59, 130, 246, 0.22);
+      background: #0f172a;
+      flex-shrink: 0;
+      display: block;
+    }
+    .avatar-hero { width: 56px; height: 56px; }
+    .avatar-contact { width: 68px; height: 68px; }
+    .avatar-fallback {
+      display: none;
+      place-items: center;
+      font-family: var(--mono);
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+    .avatar-hero.avatar-fallback { font-size: 0.95rem; }
+    .avatar-contact.avatar-fallback { font-size: 1.1rem; }
+
     /* Hero */
     .hero {
-      padding: 76px 0 64px;
+      padding: 58px 0 58px;
       display: grid;
       grid-template-columns: 1.08fr 0.92fr;
       gap: 44px;
       align-items: center;
     }
+    .hero-identity {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .identity-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+    .identity-name {
+      font-size: 0.94rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .identity-role {
+      font-weight: 500;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
     .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      padding: 6px 14px;
+      gap: 8px;
+      padding: 4px 12px;
       border-radius: 999px;
       background: rgba(16, 185, 129, 0.08);
       border: 1px solid rgba(16, 185, 129, 0.28);
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 600;
       color: #6ee7b7;
-      margin-bottom: 22px;
     }
     .pulse-dot {
-      width: 8px; height: 8px;
+      width: 7px; height: 7px;
       border-radius: 50%;
       background: var(--green);
       position: relative;
@@ -211,7 +259,7 @@
       75%, 100% { transform: scale(1.9); opacity: 0; }
     }
     h1 {
-      font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+      font-size: clamp(2.1rem, 4.1vw, 3.2rem);
       font-weight: 800;
       line-height: 1.1;
       letter-spacing: -0.035em;
@@ -225,9 +273,9 @@
     }
     .hero-sub {
       color: var(--muted);
-      font-size: 1.04rem;
+      font-size: 1.03rem;
       max-width: 560px;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
     .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .btn {
@@ -258,11 +306,11 @@
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
-      margin-top: 26px;
-      padding-top: 20px;
+      gap: 10px 22px;
+      margin-top: 24px;
+      padding-top: 18px;
       border-top: 1px solid var(--border);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--dim);
       font-family: var(--mono);
     }
@@ -529,781 +577,4 @@
       align-items: center;
       gap: 6px;
       font-family: var(--mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(59, 130, 246, 0.14);
-      border: 1px solid rgba(59, 130, 246, 0.3);
-      color: #93c5fd;
-      margin-bottom: 14px;
-    }
-    .case-badge.green { background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.32); color: #6ee7b7; }
-    .case-title { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 10px; }
-    .case-desc { color: var(--muted); font-size: 0.94rem; margin-bottom: 18px; }
-    .highlight-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-    .hl-item {
-      padding: 10px 12px;
-      border-radius: 9px;
-      background: rgba(2, 6, 23, 0.55);
-      border: 1px solid var(--border);
-    }
-    .hl-item strong { display: block; font-size: 0.88rem; color: var(--text); }
-    .hl-item span { font-size: 0.75rem; color: var(--dim); }
-
-    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
-    .tag {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      padding: 4px 9px;
-      border-radius: 6px;
-      background: rgba(30, 41, 59, 0.8);
-      color: #cbd5e1;
-      border: 1px solid rgba(148, 163, 184, 0.16);
-    }
-
-    /* Inner Tabs inside CardioCare Panel */
-    .panel-box {
-      background: rgba(2, 6, 23, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .panel-tabs {
-      display: flex;
-      border-bottom: 1px solid var(--border);
-      background: rgba(15, 23, 42, 0.65);
-      padding: 0 8px;
-    }
-    .panel-tab {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--muted);
-      padding: 12px 14px;
-      border-bottom: 2px solid transparent;
-      transition: color 0.15s ease, border-color 0.15s ease;
-    }
-    .panel-tab:hover { color: var(--text); }
-    .panel-tab.active { color: #60a5fa; border-bottom-color: #3b82f6; }
-    .panel-content { padding: 20px; flex: 1; }
-    .panel-pane { display: none; animation: fadeIn 0.25s ease; }
-    .panel-pane.active { display: block; }
-
-    .arch-flow {
-      display: grid;
-      gap: 10px;
-    }
-    .arch-node {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 11px 14px;
-      border-radius: 9px;
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border);
-      font-size: 0.82rem;
-    }
-    .arch-node code { font-family: var(--mono); font-size: 0.7rem; color: #38bdf8; }
-    .arch-arrow { text-align: center; color: var(--dim); font-family: var(--mono); font-size: 0.75rem; line-height: 1; }
-
-    .mode-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .mode-box {
-      padding: 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: rgba(15, 23, 42, 0.75);
-    }
-    .mode-box h4 { font-size: 0.86rem; color: #93c5fd; margin-bottom: 6px; }
-    .mode-box p { font-size: 0.79rem; color: var(--muted); }
-    .qa-list { display: grid; gap: 9px; font-size: 0.82rem; color: #cbd5e1; }
-    .qa-item { display: flex; gap: 9px; align-items: flex-start; }
-    .qa-check { color: var(--green); font-family: var(--mono); font-weight: 700; }
-
-    /* TradeFlow Secondary Card */
-    .case-secondary {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 28px;
-      align-items: center;
-    }
-    .feat-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 16px; margin-bottom: 18px; font-size: 0.85rem; color: #cbd5e1; }
-    .feat-list li::before { content: "✓ "; color: var(--green); font-weight: 700; }
-    .blueprint-box {
-      background: rgba(2, 6, 23, 0.65);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      font-family: var(--mono);
-      font-size: 0.74rem;
-      color: #93c5fd;
-      line-height: 1.75;
-    }
-    .bp-dim { color: var(--dim); }
-    .bp-str { color: #6ee7b7; }
-
-    /* Contact */
-    .contact-card {
-      padding: 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 26px;
-      background: linear-gradient(135deg, rgba(37, 99, 235, 0.14), rgba(15, 23, 42, 0.92));
-      border: 1px solid rgba(59, 130, 246, 0.3);
-    }
-    .email-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-top: 14px;
-      padding: 8px 12px;
-      border-radius: 9px;
-      background: rgba(2, 6, 23, 0.65);
-      border: 1px solid var(--border-strong);
-      font-family: var(--mono);
-      font-size: 0.82rem;
-    }
-    .copy-btn {
-      font-family: var(--sans);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 4px 9px;
-      border-radius: 6px;
-      background: rgba(59, 130, 246, 0.2);
-      color: #bfdbfe;
-      transition: background 0.15s ease;
-    }
-    .copy-btn:hover { background: rgba(59, 130, 246, 0.35); }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 36px;
-      color: var(--dim);
-      font-size: 0.84rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    /* Reveal Animations (Safe Progressive Enhancement) */
-    .js-anim .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .js-anim .reveal.in { opacity: 1; transform: translateY(0); }
-
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.82);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 120;
-    }
-    .modal-backdrop.open { display: flex; animation: fadeIn 0.2s ease; }
-    .modal {
-      width: 100%;
-      max-width: 720px;
-      max-height: 86vh;
-      overflow-y: auto;
-      background: #0b1120;
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.7);
-    }
-    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
-    .modal-close {
-      width: 34px; height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      display: grid;
-      place-items: center;
-      font-size: 1.1rem;
-      color: var(--muted);
-    }
-    .modal-close:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
-    .modal h4 { font-size: 0.94rem; color: #93c5fd; margin: 18px 0 6px; }
-    .modal p, .modal li { font-size: 0.9rem; color: #cbd5e1; }
-    .modal ul { padding-left: 18px; display: grid; gap: 5px; }
-
-    @media (max-width: 920px) {
-      .hero, .case-featured, .case-secondary { grid-template-columns: 1fr; }
-      .grid-3, .process-row { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 640px) {
-      .nav-links { display: none; }
-      .mobile-toggle { display: flex; }
-      .hero { padding: 48px 0 40px; gap: 32px; }
-      .highlight-grid, .mode-compare, .feat-list { grid-template-columns: 1fr; }
-      .case-featured, .contact-card { padding: 22px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-      .js-anim .reveal { opacity: 1 !important; transform: none !important; }
-    }
-  </style>
-</head>
-<body>
-  <div id="progress"></div>
-  <div class="bg-grid"></div>
-  <div class="ambient"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-
-  <!-- Header -->
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">
-        <span class="brand-mark">ZM</span>
-        <span>Zaeem Masood</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#work">Selected Work</a>
-        <a href="#process">Process</a>
-        <a href="#contact" class="nav-cta">Get in Touch</a>
-      </nav>
-      <button class="mobile-toggle" id="menuBtn" aria-label="Toggle menu">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-      </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#services">Services</a>
-      <a href="#work">Selected Work</a>
-      <a href="#process">Process</a>
-      <a href="#contact" style="color:#60a5fa;font-weight:600;">Get in Touch</a>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Hero -->
-    <div class="hero">
-      <div class="reveal in">
-        <div class="status-pill"><span class="pulse-dot"></span>Available for Remote B2B Projects · 2027</div>
-        <h1>I turn manual PDF &amp; Excel order forms into <span class="grad-text">fast B2B web portals.</span></h1>
-        <p class="hero-sub">
-          Independent full-stack developer helping wholesale distributors, trade suppliers, and manufacturers automate quoting, enforce minimum order rules, and manage incoming jobs—without enterprise ERP bloat.
-        </p>
-        <div class="cta-row">
-          <a href="#contact" class="btn btn-primary">Discuss Your Workflow &rarr;</a>
-          <a href="#work" class="btn btn-secondary">Explore Case Studies</a>
-        </div>
-        <div class="hero-meta">
-          <span><strong>Stack:</strong> React · Python/Flask · SQL</span>
-          <span><strong>Focus:</strong> US &amp; UK B2B Teams</span>
-        </div>
-      </div>
-
-      <!-- Interactive Mini-Demo -->
-      <div class="preview-shell reveal in" id="live-demo">
-        <div class="window-bar">
-          <div class="dots"><span></span><span></span><span></span></div>
-          <div class="window-url" id="windowUrl">tradeflow.demo/order-builder</div>
-        </div>
-        <div class="demo-tabs" role="tablist">
-          <button class="demo-tab active" data-demo="order">Order Builder</button>
-          <button class="demo-tab" data-demo="quote">Quote PDF</button>
-          <button class="demo-tab" data-demo="cardio">CardioCare Flow</button>
-        </div>
-        <div class="demo-body">
-          <!-- Tab 1: Interactive Wholesale Builder -->
-          <div class="demo-pane active" id="pane-order">
-            <div class="sku-row">
-              <div>
-                <div class="sku-title">Canvas Tote Bag — 12oz</div>
-                <div class="sku-meta">SKU: BAG-104 · $4.50/unit · Min 40</div>
-              </div>
-              <div class="qty-ctrl">
-                <button class="qty-btn" data-sku="0" data-delta="-20">−</button>
-                <span class="qty-val" id="qty-0">60</span>
-                <button class="qty-btn" data-sku="0" data-delta="20">+</button>
-              </div>
-            </div>
-            <div class="sku-row">
-              <div>
-                <div class="sku-title">Embroidered Cap — Low Profile</div>
-                <div class="sku-meta">SKU: CAP-209 · $6.20/unit · Min 40</div>
-              </div>
-              <div class="qty-ctrl">
-                <button class="qty-btn" data-sku="1" data-delta="-20">−</button>
-                <span class="qty-val" id="qty-1">60</span>
-                <button class="qty-btn" data-sku="1" data-delta="20">+</button>
-              </div>
-            </div>
-            <div class="moq-banner moq-ok" id="moqStatus">
-              <span>✓ MOQ Met (120/120 total · ≥40 per SKU)</span>
-              <span>Ready</span>
-            </div>
-            <div class="summary-bar">
-              <div>
-                <div class="summary-label">LIVE ORDER ESTIMATE</div>
-                <div style="font-size:0.74rem;color:var(--muted);" id="totalUnits">120 total units</div>
-              </div>
-              <div class="summary-total" id="orderTotal">$642.00</div>
-            </div>
-            <div class="mini-note">Interactive preview — try clicking + / − to test live MOQ validation.</div>
-          </div>
-
-          <!-- Tab 2: Live Auto-Quote PDF Preview -->
-          <div class="demo-pane" id="pane-quote">
-            <div class="pdf-card">
-              <div class="pdf-head">
-                <div>
-                  <strong style="font-size:0.95rem;">WHOLESALE QUOTE</strong>
-                  <div style="color:#64748b;font-size:0.7rem;">Auto-generated from portal submission</div>
-                </div>
-                <div style="text-align:right;font-family:var(--mono);font-size:0.7rem;">
-                  <div>QT-2026-0418</div>
-                  <div style="color:#64748b;">Status: Ready</div>
-                </div>
-              </div>
-              <table class="pdf-table">
-                <thead>
-                  <tr><th>SKU / Item</th><th>Qty</th><th>Amount</th></tr>
-                </thead>
-                <tbody id="pdfRows"></tbody>
-              </table>
-              <div class="pdf-total">
-                <span>Estimated Subtotal</span>
-                <span id="pdfTotal">$642.00</span>
-              </div>
-            </div>
-            <div class="mini-note">Updates automatically from your Order Builder quantities.</div>
-          </div>
-
-          <!-- Tab 3: CardioCare System Readout -->
-          <div class="demo-pane" id="pane-cardio">
-            <div class="arch-flow">
-              <div class="arch-node"><span>Auth &amp; Session</span><code>OTP Login + SQLite</code></div>
-              <div class="arch-arrow">↓</div>
-              <div class="arch-node"><span>Input Guardrails</span><code>HTTP 400 Validation</code></div>
-              <div class="arch-arrow">↓</div>
-              <div class="arch-node"><span>Dual ML Modes</span><code>Home (8) / Clinic (12)</code></div>
-              <div class="arch-arrow">↓</div>
-              <div class="arch-node"><span>Clinical Safety-Net</span><code>Override Rules Active</code></div>
-            </div>
-            <div class="mini-note">Production-style Flask + scikit-learn pipeline tested via Playwright.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- Subtle Infinite Stack Strip -->
-  <div class="marquee-wrap" aria-label="Core technology stack">
-    <div class="marquee-track">
-      <span class="marquee-item">React &amp; Vite</span>
-      <span class="marquee-item">JavaScript (ES6+)</span>
-      <span class="marquee-item">Python &amp; Flask</span>
-      <span class="marquee-item">scikit-learn ML</span>
-      <span class="marquee-item">SQLite &amp; PostgreSQL</span>
-      <span class="marquee-item">PDF Quote Automation</span>
-      <span class="marquee-item">REST API Validation</span>
-      <span class="marquee-item">Playwright QA Testing</span>
-      <span class="marquee-item">React &amp; Vite</span>
-      <span class="marquee-item">JavaScript (ES6+)</span>
-      <span class="marquee-item">Python &amp; Flask</span>
-      <span class="marquee-item">scikit-learn ML</span>
-      <span class="marquee-item">SQLite &amp; PostgreSQL</span>
-      <span class="marquee-item">PDF Quote Automation</span>
-      <span class="marquee-item">REST API Validation</span>
-      <span class="marquee-item">Playwright QA Testing</span>
-    </div>
-  </div>
-
-  <main class="container">
-    <!-- Services -->
-    <section id="services">
-      <div class="section-eyebrow reveal">01 · Capabilities</div>
-      <h2 class="reveal">Focused tools for wholesale &amp; trade teams</h2>
-      <p class="section-sub reveal">Three tightly connected systems designed to eliminate re-typing, manual spreadsheet math, and buried email orders.</p>
-
-      <div class="grid-3">
-        <div class="spotlight-card reveal">
-          <div class="icon-box">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 14h6"/></svg>
-          </div>
-          <h3>B2B Order &amp; Quote Portals</h3>
-          <p>Turn static PDF and Excel line sheets into a fast online ordering builder with built-in rules and repeat-buyer convenience.</p>
-          <ul class="service-bullets">
-            <li>SKU &amp; variant filtering</li>
-            <li>Minimum order quantity checks</li>
-            <li>1-click past order reordering</li>
-          </ul>
-        </div>
-
-        <div class="spotlight-card reveal">
-          <div class="icon-box">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-          </div>
-          <h3>Automated Quote &amp; Invoice Generators</h3>
-          <p>Automatically turn submitted orders into clean, branded PDF quotes and invoices with zero copy-paste calculation errors.</p>
-          <ul class="service-bullets">
-            <li>Tiered wholesale pricing logic</li>
-            <li>Instant downloadable PDFs</li>
-            <li>Clean customer summaries</li>
-          </ul>
-        </div>
-
-        <div class="spotlight-card reveal">
-          <div class="icon-box">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
-          </div>
-          <h3>Internal Operations Trackers</h3>
-          <p>One straightforward dashboard where sales and production teams track quotes, customer artwork files, and fulfillment status.</p>
-          <ul class="service-bullets">
-            <li>Centralized artwork/spec uploads</li>
-            <li>New → Quoted → Approved pipeline</li>
-            <li>Role-safe staff workflows</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Selected Work -->
-    <section id="work">
-      <div class="section-eyebrow reveal">02 · Selected Work</div>
-      <h2 class="reveal">Real systems engineered end to end</h2>
-      <p class="section-sub reveal">Full-stack applications combining relational databases, secure authentication, strict validation, and clean interfaces.</p>
-
-      <!-- Flagship Case Study: CardioCare AI -->
-      <div class="spotlight-card case-featured reveal">
-        <div>
-          <div class="case-badge green">● Completed Full-Stack System</div>
-          <h3 class="case-title">CardioCare AI — Risk Prediction &amp; Analytics Platform</h3>
-          <p class="case-desc">
-            An end-to-end web application built for heart disease risk assessment with a focus on exercise-induced angina—taking a scikit-learn ML pipeline out of notebooks into a secure, validated web workflow with patient history tracking.
-          </p>
-          <div class="highlight-grid">
-            <div class="hl-item"><strong>Dual Modes</strong><span>8-input Home &amp; 12-feature Clinic</span></div>
-            <div class="hl-item"><strong>Auth &amp; Security</strong><span>Registration + OTP login flow</span></div>
-            <div class="hl-item"><strong>Safety Guardrails</strong><span>Clinical overrides + HTTP 400 checks</span></div>
-            <div class="hl-item"><strong>QA Verified</strong><span>Automated Playwright walkthrough</span></div>
-          </div>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">Flask</span>
-            <span class="tag">scikit-learn</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Playwright</span>
-          </div>
-          <div class="cta-row">
-            <button class="btn btn-primary" id="openCardioModal">Inspect Full Case Study &rarr;</button>
-            <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
-          </div>
-        </div>
-
-        <!-- Interactive Technical Explorer -->
-        <div class="panel-box">
-          <div class="panel-tabs">
-            <button class="panel-tab active" data-cc="arch">Architecture</button>
-            <button class="panel-tab" data-cc="modes">Home vs. Clinic</button>
-            <button class="panel-tab" data-cc="qa">Security &amp; QA</button>
-          </div>
-          <div class="panel-content">
-            <div class="panel-pane active" id="cc-arch">
-              <div class="arch-flow">
-                <div class="arch-node"><span>Responsive Web Frontend</span><code>HTML / CSS / JS</code></div>
-                <div class="arch-arrow">↓ POST JSON / Forms</div>
-                <div class="arch-node"><span>Flask Backend &amp; API Layer</span><code>Auth + Validation</code></div>
-                <div class="arch-arrow">↓ Validated Features</div>
-                <div class="arch-node"><span>ML Inference + Safety-Net</span><code>scikit-learn</code></div>
-                <div class="arch-arrow">↓ Persistent Records</div>
-                <div class="arch-node"><span>Patient Dashboard &amp; History</span><code>SQLite DB</code></div>
-              </div>
-            </div>
-            <div class="panel-pane" id="cc-modes">
-              <div class="mode-compare">
-                <div class="mode-box">
-                  <h4>Home Mode (8 Inputs)</h4>
-                  <p>Streamlined self-check form using accessible non-lab metrics, including peak heart rate estimation for users without clinical equipment.</p>
-                </div>
-                <div class="mode-box">
-                  <h4>Clinic Mode (12 Features)</h4>
-                  <p>Expanded assessment incorporating clinical test indicators for richer diagnostic-support evaluation and dashboard history logging.</p>
-                </div>
-              </div>
-              <div style="margin-top:12px;padding:11px 13px;border-radius:9px;background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.28);font-size:0.79rem;color:#fcd34d;">
-                <strong>Safety-Net Override Logic:</strong> Flags high-risk edge cases deterministically rather than relying blindly on raw model probability outputs.
-              </div>
-            </div>
-            <div class="panel-pane" id="cc-qa">
-              <div class="qa-list">
-                <div class="qa-item"><span class="qa-check">✓</span><span>User registration and OTP-verified login flow protecting patient dashboards</span></div>
-                <div class="qa-item"><span class="qa-check">✓</span><span>Strict server-side input validation returning clean HTTP 400 errors on malformed data</span></div>
-                <div class="qa-item"><span class="qa-check">✓</span><span>Recorded live Playwright browser walkthrough covering auth, both modes, overrides, and dashboard state</span></div>
-                <div class="qa-item"><span class="qa-check">✓</span><span>Clear separation of secrets/environment config from application code</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Secondary Case Study: TradeFlow -->
-      <div class="spotlight-card case-secondary reveal">
-        <div>
-          <div class="case-badge">Reusable B2B Blueprint · In Development</div>
-          <h3 class="case-title" style="font-size:1.3rem;">TradeFlow — Wholesale Order &amp; Quote Portal</h3>
-          <p class="case-desc" style="margin-bottom:16px;">
-            A modular 4-screen ordering system designed specifically for independent distributors and manufacturers. Branding, catalog SKUs, and MOQ rules load from config so teams can test a tailored walkthrough quickly.
-          </p>
-          <ul class="feat-list">
-            <li>SKU &amp; variant quick-order builder</li>
-            <li>Automated MOQ rule enforcement</li>
-            <li>Artwork / spec file uploads</li>
-            <li>Instant downloadable PDF quotes</li>
-            <li>1-click repeat buyer reorders</li>
-            <li>Supplier admin status dashboard</li>
-          </ul>
-          <div class="tags" style="margin-bottom:16px;">
-            <span class="tag">React</span>
-            <span class="tag">Python / Flask</span>
-            <span class="tag">SQL</span>
-            <span class="tag">PDF Generation</span>
-          </div>
-          <a href="#live-demo" class="btn btn-secondary" style="padding:9px 15px;font-size:0.84rem;">Try Interactive Mini-Demo &uarr;</a>
-        </div>
-        <div class="blueprint-box">
-          <div class="bp-dim">// reusable supplier config</div>
-          {<br />
-          &nbsp;&nbsp;"company": <span class="bp-str">"Custom Supplier"</span>,<br />
-          &nbsp;&nbsp;"min_total_units": 120,<br />
-          &nbsp;&nbsp;"min_per_sku": 40,<br />
-          &nbsp;&nbsp;"quote_pdf": true,<br />
-          &nbsp;&nbsp;"artwork_upload": true,<br />
-          &nbsp;&nbsp;"reorder_1click": true<br />
-          }
-        </div>
-      </div>
-    </section>
-
-    <!-- Process -->
-    <section id="process" style="padding-top:20px;">
-      <div class="section-eyebrow reveal">03 · How We Work</div>
-      <h2 class="reveal">Straightforward, zero-bloat delivery</h2>
-      <div class="process-row">
-        <div class="process-step reveal">
-          <div class="step-num">STEP 01</div>
-          <h4>Quick Workflow Review</h4>
-          <p>Share your current PDF/Excel order sheet and rules. No sales pitch—just checking what can be automated cleanly.</p>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num">STEP 02</div>
-          <h4>Interactive Prototype Walkthrough</h4>
-          <p>See a working clickable walkthrough tailored to your products and pricing rules before committing to a full build.</p>
-        </div>
-        <div class="process-step reveal">
-          <div class="step-num">STEP 03</div>
-          <h4>Build, Test &amp; Handoff</h4>
-          <p>Clean full-stack delivery with validation, automated testing, deployment setup, and clear documentation for your team.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" style="padding-top:32px;">
-      <div class="spotlight-card contact-card reveal">
-        <div style="max-width:560px;">
-          <div class="section-eyebrow" style="margin-bottom:6px;">Let's Talk</div>
-          <h2 style="margin-bottom:8px;">Still re-typing orders from PDFs or Excel?</h2>
-          <p style="color:var(--muted);font-size:0.95rem;">
-            Send a quick email or connect on LinkedIn for a no-pressure 15-minute walkthrough of how a lightweight portal could fit your team's workflow.
-          </p>
-          <div class="email-pill">
-            <span id="emailText">zaeemmasood2004@gmail.com</span>
-            <button class="copy-btn" id="copyEmailBtn">Copy</button>
-          </div>
-        </div>
-        <div class="cta-row">
-          <a href="mailto:zaeemmasood2004@gmail.com" class="btn btn-primary">Email Me</a>
-          <a href="https://www.linkedin.com/in/zaeem-masood" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="container">
-    <span>&copy; 2026 Zaeem Masood · Independent Full-Stack Developer</span>
-    <span>React · Python · Flask · SQL · Remote (US &amp; UK)</span>
-  </footer>
-
-  <!-- CardioCare Case Study Modal -->
-  <div class="modal-backdrop" id="cardioModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <div class="modal-head">
-        <div>
-          <div class="case-badge green" style="margin-bottom:8px;">Engineering Case Study</div>
-          <h3 id="modalTitle" style="font-size:1.35rem;font-weight:800;">CardioCare AI — Exercise-Induced Angina Risk System</h3>
-        </div>
-        <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
-      </div>
-      <p>
-        CardioCare AI demonstrates taking a machine learning model from experimental scripts to a structured, multi-user web application designed for reliability, input safety, and clear user dashboards.
-      </p>
-      <h4>Problem &amp; Goal</h4>
-      <p>
-        Standalone notebooks cannot handle user accounts, history logs, input errors, or high-risk safety overrides. This system wraps scikit-learn inference inside a complete Flask + SQLite web workflow.
-      </p>
-      <h4>Key Engineering Components</h4>
-      <ul>
-        <li><strong>Dual-Mode Assessment:</strong> Supports both an accessible 8-input <em>Home Mode</em> (with peak heart rate estimation) and a detailed 12-feature <em>Clinic Mode</em>.</li>
-        <li><strong>Authentication &amp; Data Persistence:</strong> Account registration, OTP login flow, and structured SQLite history logging powering the patient dashboard.</li>
-        <li><strong>Safety-Net &amp; Validation:</strong> Server-side HTTP 400 validation blocks malformed inputs while clinical safety-net rules handle critical edge cases transparently.</li>
-        <li><strong>End-to-End Verification:</strong> Validated with an automated Playwright walkthrough testing login, predictions in both modes, override behavior, error handling, and dashboard rendering.</li>
-      </ul>
-      <div class="cta-row" style="margin-top:24px;">
-        <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View GitHub Profile</a>
-        <button class="btn btn-secondary" id="closeModalBtn">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    // Progressive animation opt-in
-    document.documentElement.classList.add("js-anim");
-
-    // Scroll Progress Bar
-    const progress = document.getElementById("progress");
-    window.addEventListener("scroll", () => {
-      const h = document.documentElement;
-      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) * 100;
-      progress.style.width = pct + "%";
-    }, { passive: true });
-
-    // Mobile Nav
-    const menuBtn = document.getElementById("menuBtn");
-    const mobileMenu = document.getElementById("mobileMenu");
-    menuBtn.addEventListener("click", () => mobileMenu.classList.toggle("open"));
-    mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => mobileMenu.classList.remove("open")));
-
-    // Scroll Reveal Observer
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-
-    // Spotlight Pointer Glow on Cards
-    document.querySelectorAll(".spotlight-card").forEach(card => {
-      card.addEventListener("mousemove", e => {
-        const r = card.getBoundingClientRect();
-        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-        card.style.setProperty("--my", (e.clientY - r.top) + "px");
-      });
-    });
-
-    // Hero Interactive Demo Tabs
-    const urlMap = {
-      order: "tradeflow.demo/order-builder",
-      quote: "tradeflow.demo/quotes/QT-2026-0418.pdf",
-      cardio: "cardiocare.app/pipeline-status"
-    };
-    document.querySelectorAll(".demo-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const key = btn.dataset.demo;
-        document.querySelectorAll(".demo-tab").forEach(b => b.classList.toggle("active", b === btn));
-        document.querySelectorAll(".demo-pane").forEach(p => p.classList.toggle("active", p.id === "pane-" + key));
-        document.getElementById("windowUrl").textContent = urlMap[key];
-      });
-    });
-
-    // Live Order Builder Logic
-    const items = [
-      { sku: "BAG-104", name: "Canvas Tote Bag", price: 4.5, qty: 60 },
-      { sku: "CAP-209", name: "Embroidered Cap", price: 6.2, qty: 60 }
-    ];
-    function renderOrder() {
-      let total = 0, units = 0, belowSku = false;
-      const pdfRows = [];
-      items.forEach((it, idx) => {
-        const line = it.qty * it.price;
-        total += line;
-        units += it.qty;
-        if (it.qty < 40) belowSku = true;
-        document.getElementById("qty-" + idx).textContent = it.qty;
-        pdfRows.push(`<tr><td>${it.sku} · ${it.name}</td><td>${it.qty}</td><td>$${line.toFixed(2)}</td></tr>`);
-      });
-      document.getElementById("totalUnits").textContent = units + " total units";
-      document.getElementById("orderTotal").textContent = "$" + total.toFixed(2);
-      document.getElementById("pdfRows").innerHTML = pdfRows.join("");
-      document.getElementById("pdfTotal").textContent = "$" + total.toFixed(2);
-
-      const moq = document.getElementById("moqStatus");
-      if (!belowSku && units >= 120) {
-        moq.className = "moq-banner moq-ok";
-        moq.innerHTML = `<span>✓ MOQ Met (${units}/120 total · ≥40 per SKU)</span><span>Ready</span>`;
-      } else {
-        const reason = units < 120 ? `Need ${120 - units} more total` : "Min 40 per SKU";
-        moq.className = "moq-banner moq-warn";
-        moq.innerHTML = `<span>! ${reason}</span><span>Blocked</span>`;
-      }
-    }
-    document.querySelectorAll(".qty-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const idx = Number(btn.dataset.sku);
-        const delta = Number(btn.dataset.delta);
-        items[idx].qty = Math.max(0, items[idx].qty + delta);
-        renderOrder();
-      });
-    });
-    renderOrder();
-
-    // CardioCare AI Inner Tabs
-    document.querySelectorAll(".panel-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const key = btn.dataset.cc;
-        document.querySelectorAll(".panel-tab").forEach(b => b.classList.toggle("active", b === btn));
-        document.querySelectorAll(".panel-pane").forEach(p => p.classList.toggle("active", p.id === "cc-" + key));
-      });
-    });
-
-    // CardioCare Modal
-    const modal = document.getElementById("cardioModal");
-    const openModal = () => { modal.classList.add("open"); document.body.style.overflow = "hidden"; };
-    const closeModal = () => { modal.classList.remove("open"); document.body.style.overflow = ""; };
-    document.getElementById("openCardioModal").addEventListener("click", openModal);
-    document.getElementById("closeModal").addEventListener("click", closeModal);
-    document.getElementById("closeModalBtn").addEventListener("click", closeModal);
-    modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
-    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
-
-    // Copy Email
-    const copyBtn = document.getElementById("copyEmailBtn");
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText("zaeemmasood2004@gmail.com");
-      } catch {
-        const range = document.createRange();
-        range.selectNode(document.getElementById("emailText"));
-        window.getSelection().removeAllRanges();
-        window.getSelection().addRange(range);
-        document.execCommand("copy");
-        window.getSelection().removeAllRanges();
-      }
-      copyBtn.textContent = "Copied ✓";
-      setTimeout(() => { copyBtn.textContent = "Copy"; }, 1800);
-    });
-  </script>
-</body>
-</html>
+      font-size: 
