@@ -645,4 +645,439 @@
         <span class="brand-mark">ZM</span>
         <span>Zaeem Masood</span>
       </a>
-      <nav
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#work">Selected Work</a>
+        <a href="#contact">Contact</a>
+        <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          Live B2B Demo &#8599;
+        </a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#work">Selected Work</a>
+      <a href="#contact">Contact</a>
+      <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" style="color: #60a5fa;">
+        Launch TradeFlow Live Demo &#8599;
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <div class="identity-row">
+          <div class="avatar-wrap avatar-sm">
+            <img src="profile.jpg" alt="Zaeem Masood" onerror="this.remove(); this.parentElement.textContent='ZM';" />
+          </div>
+          <div class="identity-meta">
+            <span class="identity-name">Zaeem Masood</span>
+            <span class="avail-pill"><span class="pulse-dot"></span>Available for Remote B2B Builds · US / UK</span>
+          </div>
+        </div>
+
+        <h1>I replace manual <span>PDF &amp; Excel order forms</span> with fast, custom B2B web portals.</h1>
+        <p class="hero-sub">
+          Built for wholesale distributors, trade suppliers, and manufacturers tired of re-typing emailed order sheets
+          and calculating tiered quotes by hand — without bloated enterprise ERP contracts.
+        </p>
+
+        <div class="cta-group">
+          <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Launch Live TradeFlow Demo &#8599;
+          </a>
+          <a href="#contact" class="btn btn-secondary">Discuss Your Workflow</a>
+        </div>
+
+        <p class="stack-line">
+          <strong>Core Stack:</strong> React · Python/Flask · SQL (+ custom integrations)
+        </p>
+      </div>
+
+      <!-- INTERACTIVE HERO PREVIEW -->
+      <div class="preview-shell">
+        <div class="preview-bar">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="preview-tabs" role="tablist">
+            <button class="preview-tab active" data-preview="builder">Order Builder</button>
+            <button class="preview-tab" data-preview="quote">Quote PDF</button>
+            <button class="preview-tab" data-preview="cardio">CardioCare Flow</button>
+          </div>
+        </div>
+        <div class="preview-body" id="previewBody"></div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="reveal">
+      <div class="section-kicker">What I Build</div>
+      <h2>Practical software tailored to how trade teams actually operate</h2>
+      <p class="section-sub">Clean, lightweight web tools deployed on modern cloud infrastructure — built to eliminate manual data entry.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>B2B Order &amp; Quote Portals</h3>
+          <p>Replace downloadable PDFs and spreadsheets with an online SKU catalog that enforces MOQs, product variants, volume discounts, and 1-click reorders.</p>
+        </div>
+        <div class="card">
+          <h3>Automated PDF Quote Engines</h3>
+          <p>Convert buyer selections and uploaded logos/specs into branded PDF quotes instantly — eliminating manual math errors and email back-and-forth.</p>
+        </div>
+        <div class="card">
+          <h3>Supplier Operations Dashboards</h3>
+          <p>Give sales and production staff one token-secured dashboard to review incoming requests, download artwork files, and track order statuses live.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section id="work" class="reveal">
+      <div class="section-kicker">Selected Work</div>
+      <h2>Production full-stack systems you can inspect live</h2>
+      <p class="section-sub">End-to-end applications built with React, Python/Flask, PostgreSQL/SQLite, and automated validation.</p>
+
+      <div class="work-stack">
+        <!-- TRADEFLOW LIVE DEMO CARD -->
+        <div class="card">
+          <div class="status-pill status-live"><span class="pulse-dot"></span>Live B2B Demo · Production Stack</div>
+          <h3>TradeFlow — Wholesale Order &amp; Quote Portal</h3>
+          <p>
+            A config-driven B2B ordering system for wholesale distributors and trade suppliers. Built so any supplier's
+            catalog, MOQ thresholds, and volume pricing tiers plug in via a single JSON configuration — backed by a
+            live Flask API and Neon PostgreSQL database.
+          </p>
+
+          <div class="feature-grid">
+            <div class="feature-item">
+              <strong>Live MOQ &amp; Tiered Math</strong>
+              Server-verified totals (100+ unit MOQ, 25/SKU rules, 5–15% bulk tiers) ignoring spoofed client prices.
+            </div>
+            <div class="feature-item">
+              <strong>Logo Upload &amp; Instant PDF</strong>
+              Validated buyer artwork uploads with live previews and browser-generated branded PDF quotes.
+            </div>
+            <div class="feature-item">
+              <strong>1-Click Reorders &amp; Admin Auth</strong>
+              PostgreSQL order history, 1-click reorder cloning, and <code>itsdangerous</code> token-secured status pipeline.
+            </div>
+          </div>
+
+          <div class="tags">
+            <span class="tag">React + Vite (Vercel)</span>
+            <span class="tag">Python / Flask (Render)</span>
+            <span class="tag">PostgreSQL (Neon)</span>
+            <span class="tag">Token Auth &amp; jsPDF</span>
+          </div>
+
+          <div class="cta-group" style="margin-top: 20px;">
+            <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Launch Live Demo &#8599;
+            </a>
+            <a href="#contact" class="case-link">Request a tailored version for your catalog &rarr;</a>
+          </div>
+        </div>
+
+        <!-- CARDIOCARE AI CASE STUDY CARD -->
+        <div class="card">
+          <div class="status-pill status-blue">Full-Stack Web Application · ML Workflow</div>
+          <h3>CardioCare AI — Clinical Risk &amp; Analytics Platform</h3>
+          <p>
+            End-to-end cardiovascular risk-assessment web application focusing on exercise-induced angina. Built to take
+            machine learning inference out of notebooks and into a secure, validated web interface with interactive history dashboards.
+          </p>
+
+          <div class="case-tabs" role="tablist">
+            <button class="case-tab active" data-case="arch">Architecture</button>
+            <button class="case-tab" data-case="modes">Home vs. Clinic Mode</button>
+            <button class="case-tab" data-case="qa">Security &amp; QA</button>
+          </div>
+          <div class="case-panel" id="casePanel"></div>
+
+          <div class="tags">
+            <span class="tag">Python / Flask</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">OTP Authentication</span>
+            <span class="tag">ML Inference &amp; Playwright QA</span>
+          </div>
+
+          <div class="cta-group" style="margin-top: 20px;">
+            <button class="btn btn-secondary" id="openModalBtn">Inspect Full Case Study</button>
+            <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="case-link">
+              View GitHub Profile &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <div class="contact-box">
+        <div class="contact-left">
+          <div class="avatar-wrap avatar-lg">
+            <img src="profile.jpg" alt="Zaeem Masood" onerror="this.remove(); this.parentElement.textContent='ZM';" />
+          </div>
+          <div>
+            <h2>Let's Talk</h2>
+            <p style="color: var(--muted); margin-top: 6px; font-size: 0.95rem;">
+              Want to turn your PDF or Excel order form into a clean B2B portal? Send a quick note for a no-pressure 15-minute walkthrough.
+            </p>
+          </div>
+        </div>
+        <div class="cta-group">
+          <a href="mailto:zaeemmasood2004@gmail.com" class="btn btn-primary">Email Me</a>
+          <button class="btn btn-secondary" id="copyEmailBtn">Copy Email</button>
+          <a href="https://www.linkedin.com/in/zaeem-masood" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn &#8599;</a>
+          <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub &#8599;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>&copy; 2026 Zaeem Masood · Independent Full-Stack Developer</span>
+    <span>React · Python · Flask · PostgreSQL</span>
+  </footer>
+
+  <!-- CARDIOCARE FULL CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <div class="status-pill status-blue" style="margin-bottom: 8px;">Technical Breakdown</div>
+          <h3 id="modalTitle">CardioCare AI — Full Case Study</h3>
+        </div>
+        <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <p style="color: var(--muted); font-size: 0.93rem;">
+        Designed to bridge raw predictive modeling with real-world clinical usability — pairing strict input validation,
+        safe clinical overrides, and longitudinal patient trend dashboards.
+      </p>
+      <h4>Dual-Mode Assessment Workflows</h4>
+      <ul>
+        <li><strong>8-Input Home Mode:</strong> Accessible screening workflow with automated peak heart rate estimation for non-clinical users.</li>
+        <li><strong>12-Feature Clinic Mode:</strong> Expanded diagnostic feature set supporting detailed clinical risk scoring.</li>
+        <li><strong>Clinical Safety-Net Overrides:</strong> Rule-based guardrails that flag high-risk red flags regardless of model confidence.</li>
+      </ul>
+      <h4>Backend, Security &amp; Verification</h4>
+      <ul>
+        <li><strong>OTP Authentication &amp; Sessions:</strong> Protected user accounts backed by relational SQLite storage for historical trend tracking.</li>
+        <li><strong>Strict Server Validation:</strong> Rejects out-of-range or malformed clinical inputs with structured HTTP 400 JSON errors.</li>
+        <li><strong>End-to-End QA:</strong> Verified user flows, dashboard charts, and form submissions via automated Playwright browser walkthroughs.</li>
+      </ul>
+      <div class="cta-group" style="margin-top: 22px;">
+        <a href="https://github.com/masood-zaeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View GitHub &#8599;</a>
+        <button class="btn btn-secondary" id="closeModalBtn2">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Scroll progress bar
+    const progressEl = document.getElementById("scrollProgress");
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) * 100;
+      progressEl.style.width = pct + "%";
+    }, { passive: true });
+
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", () => mobileMenu.classList.toggle("open"));
+    mobileMenu.querySelectorAll("a").forEach((a) =>
+      a.addEventListener("click", () => mobileMenu.classList.remove("open"))
+    );
+
+    // Card pointer spotlight glow
+    document.querySelectorAll(".card").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", e.clientX - r.left + "px");
+        card.style.setProperty("--my", e.clientY - r.top + "px");
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Interactive Hero Mini Preview
+    const previewBody = document.getElementById("previewBody");
+    const previewTabs = document.querySelectorAll(".preview-tab");
+    const miniItems = [
+      { sku: "TF-101", name: "Kraft Shipping Cartons", price: 18.0, qty: 50 },
+      { sku: "TF-202", name: "Insulated Tumbler (20 oz)", price: 16.5, qty: 30 }
+    ];
+    let activePreview = "builder";
+
+    function calcMini() {
+      const units = miniItems.reduce((s, i) => s + i.qty, 0);
+      const subtotal = miniItems.reduce((s, i) => s + i.qty * i.price, 0);
+      const discRate = units >= 250 ? 0.05 : 0;
+      const total = subtotal * (1 - discRate);
+      return { units, subtotal, discRate, total };
+    }
+
+    function renderPreview() {
+      const { units, subtotal, discRate, total } = calcMini();
+      const moqMet = units >= 100;
+      const pct = Math.min(100, Math.round((units / 100) * 100));
+
+      if (activePreview === "builder") {
+        previewBody.innerHTML = `
+          <div style="font-size:0.78rem; color:#94a3b8; margin-bottom:10px; display:flex; justify-content:space-between;">
+            <span>Interactive Mini-Demo (click + / &minus;)</span>
+            <span style="color:#60a5fa; font-weight:600;">MOQ: 100 units</span>
+          </div>
+          ${miniItems.map((item, idx) => `
+            <div class="mini-sku">
+              <div class="mini-sku-info">
+                <strong>${item.name}</strong>
+                <span>${item.sku} · $${item.price.toFixed(2)} / unit</span>
+              </div>
+              <div class="stepper">
+                <button data-idx="${idx}" data-delta="-10">&minus;</button>
+                <span>${item.qty}</span>
+                <button data-idx="${idx}" data-delta="10">+</button>
+              </div>
+            </div>
+          `).join("")}
+          <div class="moq-box">
+            <div class="moq-row">
+              <span>${moqMet ? "✓ MOQ Satisfied" : `Add ${100 - units} more units for MOQ`}</span>
+              <span style="color:${moqMet ? "#4ade80" : "#fbbf24"}">${units} / 100 u</span>
+            </div>
+            <div class="moq-track"><div class="moq-fill ${moqMet ? "ok" : ""}" style="width:${pct}%"></div></div>
+            <div style="color:#94a3b8; font-size:0.75rem;">
+              ${discRate ? "5% Bulk Tier Active (250+ units)" : "Reach 250+ units to unlock 5% volume discount"}
+            </div>
+          </div>
+          <div class="preview-foot">
+            <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" style="color:#60a5fa; font-weight:600; font-size:0.82rem;">
+              Open full live portal &#8599;
+            </a>
+            <span class="total">$${total.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+          </div>
+        `;
+        previewBody.querySelectorAll(".stepper button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const i = Number(btn.dataset.idx);
+            const d = Number(btn.dataset.delta);
+            miniItems[i].qty = Math.max(0, miniItems[i].qty + d);
+            renderPreview();
+          });
+        });
+      } else if (activePreview === "quote") {
+        previewBody.innerHTML = `
+          <div style="background:#0b1222; border:1px solid rgba(148,163,184,0.2); border-radius:10px; padding:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid rgba(148,163,184,0.15); padding-bottom:10px;">
+              <div>
+                <div style="font-weight:700; font-size:0.9rem;">OFFICIAL WHOLESALE QUOTE</div>
+                <div style="font-size:0.75rem; color:#94a3b8;">TradeFlow Wholesale · Auto-Generated PDF</div>
+              </div>
+              <span style="font-size:0.72rem; background:rgba(74,222,128,0.14); color:#86efac; padding:3px 8px; border-radius:999px; font-weight:700;">LIVE SYNC</span>
+            </div>
+            ${miniItems.map((i) => `
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:6px 0; color:#cbd5e1; border-bottom:1px dashed rgba(148,163,184,0.12);">
+                <span>${i.sku} · ${i.name} (&times;${i.qty})</span>
+                <span style="font-variant-numeric:tabular-nums;">$${(i.qty * i.price).toFixed(2)}</span>
+              </div>
+            `).join("")}
+            <div style="display:flex; justify-content:space-between; margin-top:12px; font-size:0.9rem; font-weight:700;">
+              <span>Quoted Total (${units} units)</span>
+              <span style="color:#60a5fa;">$${total.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+            </div>
+          </div>
+          <div class="preview-foot">
+            <span style="color:#94a3b8; font-size:0.78rem;">Client-side jsPDF + embedded buyer logo</span>
+            <a href="https://tradeflow-demo-chi.vercel.app" target="_blank" rel="noopener noreferrer" style="color:#60a5fa; font-weight:600; font-size:0.82rem;">Try live &#8599;</a>
+          </div>
+        `;
+      } else {
+        previewBody.innerHTML = `
+          <div style="display:grid; gap:10px;">
+            <div class="feature-item">
+              <strong>1. Dual-Mode Clinical Intake</strong>
+              8-input Home Mode (auto peak HR estimation) &amp; 12-feature Clinic Mode with HTTP 400 validation.
+            </div>
+            <div class="feature-item">
+              <strong>2. Flask ML Inference + Safety Net</strong>
+              Combines trained cardiovascular risk model with deterministic clinical override rules.
+            </div>
+            <div class="feature-item">
+              <strong>3. OTP Auth &amp; Trend Dashboard</strong>
+              Encrypted user sessions, SQLite history storage, and longitudinal patient risk charts.
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    previewTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        previewTabs.forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        activePreview = tab.dataset.preview;
+        renderPreview();
+      });
+    });
+    renderPreview();
+
+    // CardioCare AI 3-Tab Panel
+    const caseData = {
+      arch: `<ul>
+        <li><strong>Python &amp; Flask Backend:</strong> Handles strict form validation, ML inference routing, and structured JSON responses.</li>
+        <li><strong>Relational SQLite Storage:</strong> Tracks authenticated user profiles and historical risk assessments for trend dashboards.</li>
+        <li><strong>Interactive Frontend:</strong> Responsive analytics UI turning raw model probabilities into clear visual readouts.</li>
+      </ul>`,
+      modes: `<ul>
+        <li><strong>8-Input Home Mode:</strong> Streamlined screening workflow with automated peak heart rate estimation.</li>
+        <li><strong>12-Feature Clinic Mode:</strong> Full diagnostic input suite tailored for clinical parameters and exercise-induced angina metrics.</li>
+        <li><strong>Clinical Safety-Net Overrides:</strong> Hard-coded medical guardrails that escalate high-risk symptoms safely.</li>
+      </ul>`,
+      qa: `<ul>
+        <li><strong>OTP Login &amp; Access Control:</strong> Protects patient history records behind authenticated sessions.</li>
+        <li><strong>HTTP 400 Validation:</strong> Server-side boundary checks reject invalid or malformed inputs cleanly.</li>
+        <li><strong>Playwright Browser Walkthroughs:</strong> End-to-end automated testing across auth, forms, and dashboard views.</li>
+      </ul>`
+    };
+    const casePanel = document.getElementById("casePanel");
+    const caseTabs = document.querySelectorAll(".case-tab");
+    function setCaseTab(key) {
+      casePanel.innerHTML = caseData[key];
+      caseTabs.forEach((t) => t.classList.toggle("active", t.dataset.case === key));
+    }
+    caseTabs.forEach((t) => t.addEventListener("click", () => setCaseTab(t.dataset.case)));
+    setCaseTab("arch");
+
+    // Modal
+    const modal = document.getElementById("caseModal");
+    const openModal = () => modal.classList.add("open");
+    const closeModal = () => modal.classList.remove("open");
+    document.getElementById("openModalBtn").addEventListener("click", openModal);
+    document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+    document.getElementById("closeModalBtn2").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // 1-Click Copy Email
+    const copyBtn = document.getElementById("copyEmailBtn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("zaeemmasood2004@gmail.com");
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => (copyBtn.textContent = "Copy Email"), 2000);
+      } catch {
+        window.location.href = "mailto:zaeemmasood2004@gmail.com";
+      }
+    });
+  </script>
+</body>
+</html>
